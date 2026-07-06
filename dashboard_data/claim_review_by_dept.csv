@@ -1,0 +1,51 @@
+department_id,total_claim_review_tasks,avg_manual_minutes,total_manual_minutes,department_name
+D001,1787,65.5,117121.6,Cardiology
+D002,1793,72.0,129058.2,Oncology
+D003,1803,38.0,68479.1,Neurology
+D004,1798,56.2,101114.3,Emergency
+D005,1832,51.8,94946.4,Radiology
+D006,1858,64.8,120315.7,Family Medicine
+D007,1807,45.8,82672.1,Pediatrics
+D008,1815,30.4,55111.8,Orthopedics
+D009,1793,61.5,110264.9,Dermatology
+D010,1797,35.3,63520.3,Endocrinology
+D011,1792,36.1,64759.1,Gastroenterology
+D012,1857,51.1,94902.2,Pulmonology
+D013,1783,65.0,115867.9,Nephrology
+D014,1807,31.0,56100.0,Psychiatry
+D015,1825,56.4,102933.6,Surgery
+D016,1822,43.3,78867.9,Obstetrics
+D017,1804,43.9,79158.9,Gynecology
+D018,1720,49.1,84371.7,Urology
+D019,1729,41.2,71171.9,Ophthalmology
+D020,1795,35.4,63512.8,ENT
+D021,1712,37.2,63604.2,Internal Medicine
+D022,1743,63.9,111405.3,Rehabilitation
+D023,1806,62.9,113618.1,Geriatrics
+D024,1742,40.7,70854.8,Infectious Disease
+D025,1785,53.4,95401.1,Rheumatology
+D026,1832,48.4,88734.3,Cardiology Unit 2
+D027,1839,45.4,83419.8,Oncology Unit 2
+D028,1809,34.2,61947.3,Neurology Unit 2
+D029,1800,69.7,125533.3,Emergency Unit 2
+D030,1800,67.1,120702.8,Radiology Unit 2
+D031,1828,50.8,92888.6,Family Medicine Unit 2
+D032,1799,36.7,66092.3,Pediatrics Unit 2
+D033,1925,113.9,219203.4,Orthopedics Unit 2
+D034,1800,121.9,219378.6,Dermatology Unit 2
+D035,1823,36.1,65726.3,Endocrinology Unit 2
+D036,1750,66.7,116789.3,Gastroenterology Unit 2
+D037,1858,50.6,94050.7,Pulmonology Unit 2
+D038,1902,64.3,122224.4,Nephrology Unit 2
+D039,1791,97.8,175118.9,Psychiatry Unit 2
+D040,1768,29.7,52519.4,Surgery Unit 2
+D041,1756,60.8,106777.8,Obstetrics Unit 2
+D042,1833,30.2,55344.3,Gynecology Unit 2
+D043,1811,63.2,114416.8,Urology Unit 2
+D044,1810,43.3,78293.6,Ophthalmology Unit 2
+D045,1788,39.4,70518.3,ENT Unit 2
+D046,1820,58.5,106534.2,Internal Medicine Unit 2
+D047,1765,31.6,55825.5,Rehabilitation Unit 2
+D048,1763,110.2,194250.8,Geriatrics Unit 2
+D049,1838,40.5,74347.8,Infectious Disease Unit 2
+D050,1808,29.7,53630.6,Rheumatology Unit 2

@@ -1,0 +1,51 @@
+department_name,claim_denial_risk
+Cardiology,0.214
+Oncology,0.104
+Neurology,0.06
+Emergency,0.041
+Radiology,0.169
+Family Medicine,0.158
+Pediatrics,0.208
+Orthopedics,0.199
+Dermatology,0.079
+Endocrinology,0.073
+Gastroenterology,0.098
+Pulmonology,0.21
+Nephrology,0.145
+Psychiatry,0.331
+Surgery,0.219
+Obstetrics,0.218
+Gynecology,0.11
+Urology,0.131
+Ophthalmology,0.162
+ENT,0.067
+Internal Medicine,0.061
+Rehabilitation,0.131
+Geriatrics,0.294
+Infectious Disease,0.095
+Rheumatology,0.133
+Cardiology Unit 2,0.214
+Oncology Unit 2,0.159
+Neurology Unit 2,0.111
+Emergency Unit 2,0.199
+Radiology Unit 2,0.139
+Family Medicine Unit 2,0.054
+Pediatrics Unit 2,0.083
+Orthopedics Unit 2,0.082
+Dermatology Unit 2,0.115
+Endocrinology Unit 2,0.108
+Gastroenterology Unit 2,0.109
+Pulmonology Unit 2,0.064
+Nephrology Unit 2,0.386
+Psychiatry Unit 2,0.073
+Surgery Unit 2,0.053
+Obstetrics Unit 2,0.061
+Gynecology Unit 2,0.199
+Urology Unit 2,0.083
+Ophthalmology Unit 2,0.04
+ENT Unit 2,0.215
+Internal Medicine Unit 2,0.064
+Rehabilitation Unit 2,0.353
+Geriatrics Unit 2,0.129
+Infectious Disease Unit 2,0.056
+Rheumatology Unit 2,0.188
